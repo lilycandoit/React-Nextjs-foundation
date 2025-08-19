@@ -1,0 +1,37 @@
+# OS / System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment variables
+.env
+.env*.local
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+
+# Optional: test coverage
+coverage/
+
+# Optional: if you use TypeScript
+*.tsbuildinfo
+
+# Optional: if you use Next.js analytics
+.next/cache/
+
+# Optional: Mac trash
+.Trash
